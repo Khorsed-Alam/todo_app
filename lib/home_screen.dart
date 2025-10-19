@@ -18,7 +18,9 @@ class _HomeScreenState extends State<HomeScreen> {
     return Scaffold(
       backgroundColor: Colors.grey.shade50,
       appBar: AppBar(
-          title: Text('Todo List')
+        backgroundColor: Colors.greenAccent,
+          title: Text('Todo List'),
+        centerTitle: true,
       ),
       body: ListView.builder(
         itemCount: todoList.length,

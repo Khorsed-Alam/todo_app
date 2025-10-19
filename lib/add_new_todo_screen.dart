@@ -19,7 +19,11 @@ class _AddNewTodoScreenState extends State<AddNewTodoScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: Text('Add new todo')),
+      backgroundColor: Colors.greenAccent,
+      appBar: AppBar(
+          title: Text('Add new todo'),
+        centerTitle: true,
+      ),
       body: Padding(
         padding: const EdgeInsets.all(16),
         child: Form(
