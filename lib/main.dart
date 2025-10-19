@@ -5,19 +5,11 @@
 
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
-import 'package:todo_app/home_screen.dart';
+import 'package:todo_app/TodoApp.dart';
+
 
 void main(){
-  runApp(const TodoApp());
+  runApp(Todoapp());
 }
 
-class TodoApp extends StatelessWidget {
-  const TodoApp({super.key});
 
-  @override
-  Widget build(BuildContext context) {
-    return  MaterialApp(
-      home: HomeScreen(),
-    );
-  }
-}
